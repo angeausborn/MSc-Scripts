@@ -1,0 +1,16 @@
+#Change directory
+cd /Users/angelarasmussen-berrington/Desktop/NextFlow_Data
+
+#Run analysis
+nextflow run nf-core/viralrecon \
+    --input ViralRecon_Input.csv \
+    --platform illumina \
+    --protocol amplicon \
+    --genome 'MN908947.3' \
+    --primer_set artic \
+    --primer_set_version v4.1 \
+    --outdir Desktop/ViralRecon_Data/Output \
+    --variant_caller ivar \
+    --consensus_caller ivar \
+    --skip_asciigenome --skip_assembly \
+    --profile <docker/singularity/podman/conda/institute>
