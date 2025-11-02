@@ -7,16 +7,8 @@ cd $HOME/.local/bin
 #Update nextflow
 bash nextflow self-update
 
+#Change Folder
+cd /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/
+
 #Run analysis
-bash nextflow run nf-core/viralrecon \
-    --input ViralRecon_Input.csv \
-    --platform illumina \
-    --protocol amplicon \
-    --genome 'MN908947.3' \
-    --primer_set artic \
-    --primer_set_version v4.1 \
-    --outdir Desktop/ViralRecon_Data/Output \
-    --variant_caller ivar \
-    --consensus_caller ivar \
-    --skip_asciigenome --skip_assembly \
-    --profile <docker/singularity/podman/conda/institute>
+bash nextflow run nf-core/viralrecon --input /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Practice.csv --outdir /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Output --platform illumina --protocol amplicon --genome 'MN908947.3' --primer_set artic --primer_set_version 4.1 --skip_assembly -profile docker
