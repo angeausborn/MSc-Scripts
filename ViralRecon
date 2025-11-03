@@ -1,8 +1,14 @@
+#Confirm Java is installed
+java -version
+
 #Download NextFlow
 curl -s https://get.nextflow.io | bash
 
-#Change directory
-cd $HOME/.local/bin
+#Make nextflow executable
+chmod +x nextflow
+
+#Move nextflow to a different directory
+mv /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/
 
 #Update nextflow
 bash nextflow self-update
@@ -10,7 +16,7 @@ bash nextflow self-update
 #Activate container podman
 podman start
 
-#Change Folder
+#Change to folder with data
 cd /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/
 
 #Run analysis
