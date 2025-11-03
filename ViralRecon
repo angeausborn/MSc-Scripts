@@ -10,6 +10,9 @@ chmod +x nextflow
 #Move nextflow to a different directory
 mv /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/
 
+#Connect to AWS
+ssh -i "ange.pem" ec2-user@ec2-18-188-127-42.us-east-2.compute.amazonaws.com
+
 #Update nextflow
 bash nextflow self-update
 
