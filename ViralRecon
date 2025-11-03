@@ -7,8 +7,11 @@ cd $HOME/.local/bin
 #Update nextflow
 bash nextflow self-update
 
+#Activate container podman
+podman start
+
 #Change Folder
 cd /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/
 
 #Run analysis
-bash nextflow run nf-core/viralrecon --input /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Practice.csv --outdir /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Output --platform illumina --protocol amplicon --genome 'MN908947.3' --primer_set artic --primer_set_version 4.1 --skip_assembly -profile docker
+bash nextflow run nf-core/viralrecon --input /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Practice.csv --outdir /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/WWE/Output --platform illumina --protocol amplicon --genome 'MN908947.3' --primer_set artic --primer_set_version 4.1 --skip_assembly -profile podman -c /Users/angelarasmussen-berrington/Desktop/NextFlow_Data/base.config
