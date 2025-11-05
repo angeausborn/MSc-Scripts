@@ -28,3 +28,6 @@ bash nextflow run nf-core/viralrecon --input /home/angerb/Practice.csv --outdir 
 
 #Run fastp. Output is provides number of intput reads.
 fastp =i <read 1> -I <read 2> -o <output 1> -O <output 2>
+
+#Concatenate files.
+cat <file 1> <file 2> > <new file>
